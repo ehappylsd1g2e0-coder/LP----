@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>リンク集 | 松尾佳宏</title>
+    <meta name="description" content="松尾佳宏のリンク集。著書（Amazon）、Voicy、X（旧Twitter）への公式リンクをまとめました。" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="リンク集 | 松尾佳宏" />
+    <meta property="og:description" content="著書（Amazon）、Voicy、X（旧Twitter）への公式リンクをまとめました。" />
+    <meta property="og:url" content="" />
+    <meta property="og:image" content="/og-image.svg" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="リンク集 | 松尾佳宏" />
+    <meta name="twitter:description" content="著書（Amazon）、Voicy、X（旧Twitter）への公式リンクをまとめました。" />
+    <meta name="twitter:image" content="/og-image.svg" />
+
+    <!-- Favicon -->
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="hero">
+        <div class="avatar" aria-hidden="true">YM</div>
+        <h1 class="title">リンク集</h1>
+        <p class="subtitle">松尾佳宏 | 著書・Voicy・X</p>
+      </header>
+
+      <section class="links">
+        <a class="link-card primary" href="https://amzn.asia/d/iqxq24Y" target="_blank" rel="noopener noreferrer">
+          <div class="link-title">Amazon（著書）</div>
+          <div class="link-desc">amzn.asia/d/iqxq24Y</div>
+        </a>
+
+        <a class="link-card" href="https://voicy.jp/channel/821429" target="_blank" rel="noopener noreferrer">
+          <div class="link-title">Voicy チャンネル</div>
+          <div class="link-desc">voicy.jp/channel/821429</div>
+        </a>
+
+        <a class="link-card" id="x-link" href="https://x.com/mahiro183672" target="_blank" rel="noopener noreferrer">
+          <div class="link-title">X（旧Twitter）</div>
+          <div class="link-desc">x.com/mahiro183672</div>
+        </a>
+      </section>
+
+      <footer class="footer">
+        <small>© <span id="year"></span> Yoshihiro Matsuo.</small>
+      </footer>
+    </main>
+
+    <script>
+      // 年表示
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
